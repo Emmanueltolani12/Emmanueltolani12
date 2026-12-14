@@ -5,7 +5,7 @@
 - :dancing_men: I’m looking forward to collaborating on applied microeconometric studies in agriculture and nutrition
 - 💬 Reach out to me about R & python for data analytics
 - 🤓 Currently learning about probabilistic geospatial analysis for sustainable agriculture and nutrition security
-- 📫 Get in touch through:
+- 📫 Happy to talk research, collaborations, or any data puzzle that has kept you up at night: a causal question, a model that won't converge, a stubborn prior, or a chain that won't mix. Get in touch through:
   - [📩 emmanuel.tolani@tum.de](mailto:emmanuel.tolani@tum.de) or [emmanueltolani@gmail.com](mailto:emmanueltolani@gmail.com)
   - [<img align="absmiddle" alt="ORCID" src="https://img.shields.io/badge/ORCID-0000%200001%206084%201192-808080?style=for-the-badge&amp;logo=orcid">](https://orcid.org/0000-0001-6084-1192)
   - [<img align="absmiddle" alt="X" src="https://img.shields.io/badge/X-Emmanuel%20Tolani-black?style=for-the-badge&amp;logo=x&amp;logoColor=white">](https://x.com/EmmanuelTolani)
